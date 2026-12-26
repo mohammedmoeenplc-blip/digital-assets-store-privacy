@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d1b">
+  <meta name="description" content="سياسة الخصوصية لتطبيق DigitalAssetsStore. تعرف على كيفية جمع بياناتك واستخدامها وحمايتها.">
+
+  <title>سياسة الخصوصية | DigitalAssetsStore</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #080d1b;
+      --surface: #111a2e;
+      --surface2: #16223a;
+      --primary: #4f8cff;
+      --secondary: #7c5cff;
+      --text: #edf3ff;
+      --muted: #a5b2ca;
+      --border: rgba(255,255,255,.08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background:
+        radial-gradient(circle at 10% 5%, rgba(79,140,255,.13), transparent 28%),
+        radial-gradient(circle at 90% 25%, rgba(124,92,255,.10), transparent 30%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      min-height: 100vh;
+    }
+
+    a {
+      color: #78aaff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      color: #a8c8ff;
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(920px, 92%);
+      margin: auto;
+    }
+
+    header {
+      padding: 65px 0 45px;
+      text-align: center;
+    }
+
+    .logo {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 20px;
+      border-radius: 23px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      box-shadow: 0 12px 40px rgba(79,140,255,.25);
+      font-size: 34px;
+      font-weight: 800;
+    }
+
+    .brand {
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -.5px;
+    }
+
+    .brand span {
+      color: #72a5ff;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      margin-top: 9px;
+      font-size: 15px;
+    }
+
+    .hero {
+      padding: 30px;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(79,140,255,.12), rgba(124,92,255,.08));
+      margin-bottom: 25px;
+    }
+
+    .hero h1 {
+      font-size: 27px;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 17px;
+      padding: 6px 14px;
+      background: rgba(79,140,255,.13);
+      color: #9ec1ff;
+      border-radius: 30px;
+      font-size: 12px;
+    }
+
+    .policy-card {
+      background: rgba(17,26,46,.88);
+      border: 1px solid var(--border);
+      border-radius: 19px;
+      padding: 27px;
+      margin-bottom: 17px;
+      transition: .25s ease;
+    }
+
+    .policy-card:hover {
+      border-color: rgba(79,140,255,.35);
+      transform: translateY(-2px);
+    }
+
+    .policy-card h2 {
+      font-size: 19px;
+      margin-bottom: 13px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
+
+    .number {
+      width: 32px;
+      height: 32px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      font-size: 14px;
+      color: white;
+    }
+
+    .policy-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .policy-card ul {
+      padding-right: 22px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .policy-card li {
+      margin-bottom: 7px;
+    }
+
+    .highlight {
+      color: #a9c8ff;
+      font-weight: 700;
+    }
+
+    .contact {
+      background: linear-gradient(135deg, rgba(79,140,255,.15), rgba(124,92,255,.13));
+      border: 1px solid rgba(79,140,255,.2);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      margin: 30px 0;
+    }
+
+    .contact h2 {
+      margin-bottom: 8px;
+    }
+
+    .contact p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .email {
+      display: inline-block;
+      direction: ltr;
+      background: rgba(255,255,255,.07);
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 25px 10px 35px;
+      color: #71809c;
+      font-size: 12px;
+    }
+
+    @media(max-width:600px) {
+      header {
+        padding-top: 42px;
+      }
+
+      .brand {
+        font-size: 25px;
+      }
+
+      .hero {
+        padding: 23px;
+      }
+
+      .hero h1 {
+        font-size: 23px;
+      }
+
+      .policy-card {
+        padding: 21px;
+      }
+
+      .policy-card h2 {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="container">
+      <div class="logo">D</div>
+      <div class="brand">Digital<span>Assets</span>Store</div>
+      <p class="subtitle">Your Digital World, All in One Place</p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>سياسة الخصوصية</h1>
+      <p>
+        نحن في DigitalAssetsStore نحترم خصوصيتك ونحرص على التعامل
+        مع بياناتك بمسؤولية وشفافية. توضح هذه الصفحة أنواع المعلومات
+        التي قد نعالجها وكيفية استخدامها وحمايتها.
+      </p>
+      <span class="updated">آخر تحديث: 26 ديسمبر 2026</span>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">1</span> مقدمة</h2>
+      <p>
+        تنطبق سياسة الخصوصية هذه على تطبيق DigitalAssetsStore
+        وخدماته الرقمية. باستخدام التطبيق، فإنك تقر باطلاعك على
+        الممارسات الموضحة في هذه السياسة.
+      </p>
+      <p>
+        إذا لم تكن موافقًا على هذه السياسة، يمكنك التوقف عن استخدام
+        التطبيق وخدماته.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">2</span> المعلومات التي قد نجمعها</h2>
+      <p>قد نعالج الأنواع التالية من المعلومات عند استخدام التطبيق:</p>
+      <ul>
+        <li>معلومات الحساب، مثل عنوان البريد الإلكتروني ومعرّف المستخدم.</li>
+        <li>معلومات المنتجات التي تشاهدها أو تطلب تنزيلها.</li>
+        <li>سجلات عمليات الشراء والتنزيل اللازمة لتقديم الخدمة والتحقق من الاستحقاقات.</li>
+        <li>بيانات تقنية ضرورية لتشغيل التطبيق وتحسين أدائه ومعالجة الأخطاء.</li>
+        <li>المعلومات التي ترسلها إلينا عند التواصل مع فريق الدعم.</li>
+      </ul>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">3</span> كيف نستخدم المعلومات؟</h2>
+      <p>نستخدم المعلومات للأغراض المتعلقة بتشغيل خدمات التطبيق، ومنها:</p>
+      <ul>
+        <li>إنشاء الحسابات وإدارة تسجيل الدخول.</li>
+        <li>توفير المنتجات الرقمية وإدارة الوصول إليها.</li>
+        <li>التحقق من عمليات الشراء واستحقاقات المستخدمين.</li>
+        <li>تسجيل عمليات المشاهدة والتنزيل عند الحاجة لتقديم الخدمة.</li>
+        <li>حماية التطبيق من الاستخدام غير المصرح به والاحتيال.</li>
+        <li>تحسين أداء التطبيق ومعالجة المشكلات التقنية.</li>
+        <li>الرد على استفسارات المستخدمين وطلبات الدعم.</li>
+      </ul>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">4</span> خدمات الجهات الخارجية</h2>
+      <p>
+        يعتمد التطبيق على بعض خدمات الجهات الخارجية لتشغيل وظائفه
+        الأساسية. وقد تشمل هذه الخدمات:
+      </p>
+      <ul>
+        <li>
+          <span class="highlight">Firebase Authentication:</span>
+          لإدارة الحسابات وتسجيل الدخول.
+        </li>
+        <li>
+          <span class="highlight">Cloud Firestore:</span>
+          لتخزين وإدارة بيانات التطبيق اللازمة لتقديم الخدمات.
+        </li>
+        <li>
+          <span class="highlight">Firebase Cloud Functions:</span>
+          لتنفيذ بعض العمليات والتحقق من الطلبات وعمليات الشراء.
+        </li>
+        <li>
+          <span class="highlight">Firebase Storage:</span>
+          لتخزين وتوفير الملفات الرقمية عند استخدامه لهذه الوظيفة.
+        </li>
+        <li>
+          <span class="highlight">Google Play Billing:</span>
+          لمعالجة عمليات الشراء داخل التطبيق والتحقق منها.
+        </li>
+      </ul>
+      <p>
+        تخضع معالجة البيانات بواسطة هذه الخدمات أيضًا لسياسات
+        الخصوصية والشروط الخاصة بمقدميها.
+      </p>
+      <p>
+        سياسة خصوصية Google:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">
+          https://policies.google.com/privacy
+        </a>
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">5</span> عمليات الشراء والمدفوعات</h2>
+      <p>
+        يستخدم التطبيق Google Play Billing لإدارة عمليات الشراء
+        الرقمية المؤهلة داخل التطبيق والتحقق من صحتها.
+      </p>
+      <p>
+        تتم معالجة معلومات الدفع وفق أنظمة Google Play. وقد يتلقى
+        التطبيق معلومات تقنية متعلقة بالعملية، مثل حالة الشراء
+        ومعرّف المعاملة أو بيانات التحقق اللازمة لتفعيل المنتج.
+      </p>
+      <p>
+        لا نطلب منك إرسال بيانات بطاقتك المصرفية أو كلمة مرور
+        حساب Google عبر التطبيق.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">6</span> مشاركة المعلومات</h2>
+      <p>
+        لا نبيع المعلومات الشخصية للمستخدمين. وقد تتم معالجة أو
+        مشاركة المعلومات بالقدر اللازم لتقديم الخدمات وتشغيلها،
+        مثل استخدام مزودي البنية التحتية والتحقق من عمليات الشراء.
+      </p>
+      <p>
+        وقد نفصح عن المعلومات إذا كان ذلك مطلوبًا بموجب القانون
+        أو لحماية حقوق التطبيق ومستخدميه أو منع إساءة الاستخدام.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">7</span> حماية المعلومات</h2>
+      <p>
+        نتخذ إجراءات تقنية وتنظيمية مناسبة للمساعدة في حماية
+        المعلومات من الوصول غير المصرح به أو الفقدان أو التعديل.
+      </p>
+      <p>
+        ومع ذلك، لا يمكن ضمان أمان نقل البيانات أو تخزينها
+        عبر الإنترنت بنسبة مطلقة.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">8</span> الاحتفاظ بالبيانات</h2>
+      <p>
+        نحتفظ بالمعلومات للمدة اللازمة لتشغيل التطبيق وتقديم
+        الخدمات والوفاء بالالتزامات القانونية ومعالجة النزاعات
+        وحماية حقوق المستخدمين والتطبيق.
+      </p>
+      <p>
+        قد تختلف مدة الاحتفاظ بحسب نوع البيانات والغرض من معالجتها
+        والمتطلبات القانونية أو التشغيلية ذات الصلة.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">9</span> حذف الحساب والبيانات</h2>
+      <p>
+        يمكنك طلب حذف حسابك من خلال ميزة حذف الحساب المتاحة داخل
+        التطبيق، إذا كانت متوفرة في إصدارك.
+      </p>
+      <p>
+        عند تنفيذ طلب الحذف، تتم إزالة بيانات الحساب المرتبطة به
+        وفق آلية الحذف المعتمدة في التطبيق.
+      </p>
+      <p>
+        قد نحتفظ ببعض السجلات المحدودة أو المعدلة التي لا تكشف
+        هوية المستخدم، عندما يكون ذلك ضروريًا لأغراض قانونية
+        أو أمنية أو محاسبية أو لمنع الاحتيال.
+      </p>
+      <p>
+        كما يمكنك التواصل معنا عبر البريد الإلكتروني لطلب
+        المساعدة بشأن حذف الحساب أو البيانات.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">10</span> خصوصية الأطفال</h2>
+      <p>
+        التطبيق ليس موجهًا عمدًا للأطفال دون السن المسموح به
+        وفق القوانين المعمول بها. ولا نجمع عن قصد معلومات شخصية
+        من الأطفال دون الحصول على الموافقات اللازمة حيثما تطلبها
+        القوانين.
+      </p>
+      <p>
+        إذا علمت أن طفلًا قد زودنا بمعلومات شخصية دون موافقة
+        مناسبة، يرجى التواصل معنا لاتخاذ الإجراء اللازم.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">11</span> حقوق المستخدم</h2>
+      <p>
+        يمكنك التواصل معنا للاستفسار عن بياناتك أو طلب تصحيحها
+        أو حذفها، وفق القوانين المعمول بها والقيود القانونية
+        والتشغيلية ذات الصلة.
+      </p>
+    </section>
+
+    <section class="policy-card">
+      <h2><span class="number">12</span> التعديلات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث هذه السياسة من وقت لآخر لمواكبة التغييرات
+        في التطبيق أو الخدمات أو المتطلبات القانونية.
+      </p>
+      <p>
+        سيتم نشر النسخة المحدثة على هذه الصفحة مع تعديل تاريخ
+        آخر تحديث.
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>تواصل معنا</h2>
+      <p>
+        إذا كانت لديك أي أسئلة أو استفسارات تتعلق بسياسة الخصوصية
+        أو بياناتك الشخصية، يسعدنا التواصل معك.
+      </p>
+      <a class="email" href="mailto:mohammed.moeen.plc@gmail.com">
+        mohammed.moeen.plc@gmail.com
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 DigitalAssetsStore. جميع الحقوق محفوظة.</p>
+    <p>Your Digital World, All in One Place.</p>
+  </footer>
+
+</body>
+</html>
